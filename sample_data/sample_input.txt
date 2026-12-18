@@ -1,0 +1,6 @@
+# Fictional sample input - invented for demonstration, not a real client.
+client_message: We need copy for 2 landing pages for our booking app and a short welcome email. Tone should be friendly, not salesy.
+services: landing page copy for 2 pages; 1 welcome email; 1 round of revisions
+exclusions: design work; sending the email; ongoing social posts
+rate: $450 fixed
+timeline: first draft in 5 business days
